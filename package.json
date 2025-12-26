@@ -1,0 +1,28 @@
+{
+  "name": "excuse-as-a-service",
+  "version": "1.0.0",
+  "description": "A lightweight API that generates context-aware, unique excuses using LLMs",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "api",
+    "excuse",
+    "llm",
+    "ai",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "@google/generative-ai": "^0.21.0"
+  }
+}
+

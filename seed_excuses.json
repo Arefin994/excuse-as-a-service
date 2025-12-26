@@ -1,0 +1,493 @@
+{
+  "office": {
+    "professional": {
+      "low": [
+        "I'm currently prioritizing other commitments that require my immediate attention.",
+        "I need to review my current workload before taking on additional tasks.",
+        "I have a scheduling conflict that prevents me from accommodating this request."
+      ],
+      "medium": [
+        "Due to an unexpected system issue, I'll need a bit more time to ensure everything is stable.",
+        "I'm waiting on a dependency from another team before I can proceed.",
+        "There's a critical bug that needs my immediate attention before I can focus on this."
+      ],
+      "high": [
+        "I'm dealing with a production incident that requires my full attention right now.",
+        "An urgent client escalation has come up that I need to address immediately.",
+        "There's a security issue that needs immediate resolution before I can help with this."
+      ]
+    },
+    "casual": {
+      "low": [
+        "I've got too much on my plate right now to take this on.",
+        "I'm swamped with other stuff at the moment.",
+        "Not really feeling up to this today, sorry."
+      ],
+      "medium": [
+        "Something came up that I need to deal with first.",
+        "I'm stuck on another task that's taking longer than expected.",
+        "My computer decided to update at the worst possible time."
+      ],
+      "high": [
+        "Everything's on fire right now, can't help at the moment.",
+        "I'm in the middle of putting out a major fire, literally.",
+        "The server crashed and I need to fix it ASAP."
+      ]
+    },
+    "funny": {
+      "low": [
+        "My code is currently in a relationship with bugs and needs my attention.",
+        "I'm in a meeting with my rubber duck and it's running long.",
+        "My IDE is having an existential crisis and I'm its therapist."
+      ],
+      "medium": [
+        "A wild bug appeared and it's super effective against my productivity.",
+        "My git history is telling a horror story and I need to rewrite it.",
+        "The coffee machine broke and my brain went offline."
+      ],
+      "high": [
+        "The servers are staging a rebellion and I'm the negotiator.",
+        "My code deployed itself to production and it's not happy about it.",
+        "The database went on strike and I'm the union representative."
+      ]
+    },
+    "desperate": {
+      "low": [
+        "I really wish I could help, but I'm completely overwhelmed.",
+        "I'm sorry, I just can't take on anything else right now.",
+        "I know this is important, but I'm at my absolute limit."
+      ],
+      "medium": [
+        "I'm drowning in work and can't see the surface anymore.",
+        "Please, I'm barely keeping my head above water as it is.",
+        "I'm so behind that I'm starting to question my life choices."
+      ],
+      "high": [
+        "I'm in full panic mode and can't think straight right now.",
+        "Everything is falling apart and I'm the only one holding it together.",
+        "I'm one more task away from a complete mental breakdown."
+      ]
+    }
+  },
+  "exam": {
+    "professional": {
+      "low": [
+        "I need additional time to prepare adequately for this assessment.",
+        "I have a scheduling conflict that prevents me from attending.",
+        "I require more time to review the material thoroughly."
+      ],
+      "medium": [
+        "I wasn't feeling well this morning and need to reschedule.",
+        "There was a family emergency that requires my attention.",
+        "I encountered unexpected technical difficulties during preparation."
+      ],
+      "high": [
+        "I'm experiencing severe health issues that prevent me from taking the exam.",
+        "There's been a critical family emergency that I must attend to immediately.",
+        "I'm dealing with a medical situation that makes it impossible to focus."
+      ]
+    },
+    "casual": {
+      "low": [
+        "I'm not ready for this at all, need more time.",
+        "I totally forgot this was happening today.",
+        "I didn't study enough, can we reschedule?"
+      ],
+      "medium": [
+        "I woke up feeling terrible, probably shouldn't take it today.",
+        "Something important came up that I can't miss.",
+        "My notes got deleted and I need time to recover them."
+      ],
+      "high": [
+        "I'm really sick and can barely function right now.",
+        "There's an emergency at home I need to deal with.",
+        "I'm having a panic attack and can't think straight."
+      ]
+    },
+    "funny": {
+      "low": [
+        "My brain decided to take a vacation without telling me.",
+        "I had a dream I already took the exam, so I thought I was done.",
+        "My study notes got abducted by aliens, I'm filing a report."
+      ],
+      "medium": [
+        "My calculator developed trust issues and won't work with me anymore.",
+        "I accidentally studied for the wrong exam, classic me.",
+        "My motivation ran away and I'm currently in negotiations to get it back."
+      ],
+      "high": [
+        "My brain blue-screened and needs a reboot before the exam.",
+        "I'm having an existential crisis about the meaning of grades.",
+        "My confidence level is currently at 404 - Not Found."
+      ]
+    },
+    "desperate": {
+      "low": [
+        "I'm so not ready for this, please give me more time.",
+        "I know I should have studied more, I'm really sorry.",
+        "I'm panicking and can't focus on anything right now."
+      ],
+      "medium": [
+        "I'm having a breakdown and can't handle this right now.",
+        "Please, I need more time, I'm completely overwhelmed.",
+        "I'm so stressed I can't even remember my own name."
+      ],
+      "high": [
+        "I'm having a full-blown panic attack, I can't do this.",
+        "I'm completely falling apart, please help me.",
+        "I'm at my breaking point and need to step away."
+      ]
+    }
+  },
+  "family": {
+    "professional": {
+      "low": [
+        "I have prior commitments that prevent me from attending.",
+        "I need to manage my schedule more carefully before committing.",
+        "I have other family obligations that take precedence."
+      ],
+      "medium": [
+        "I have a work commitment that I cannot reschedule.",
+        "There's an important meeting that conflicts with this time.",
+        "I'm dealing with an urgent matter that requires my attention."
+      ],
+      "high": [
+        "I'm dealing with a work emergency that requires immediate attention.",
+        "There's a critical situation at work that I must address.",
+        "I have an urgent professional obligation that cannot be delayed."
+      ]
+    },
+    "casual": {
+      "low": [
+        "I've got other plans that I can't get out of.",
+        "I'm already committed to something else.",
+        "I need some time to myself right now."
+      ],
+      "medium": [
+        "Something came up that I really need to handle.",
+        "I'm not feeling up to it today, maybe next time.",
+        "I've got too much going on right now."
+      ],
+      "high": [
+        "I'm dealing with something urgent, can't make it.",
+        "There's an emergency I need to handle right away.",
+        "I'm in the middle of something important, sorry."
+      ]
+    },
+    "funny": {
+      "low": [
+        "My couch has claimed me as its own and won't let me leave.",
+        "I'm in a committed relationship with my bed right now.",
+        "My Netflix queue is calling and it sounds desperate."
+      ],
+      "medium": [
+        "My cat is staging an intervention and won't let me go.",
+        "I'm currently in negotiations with my pajamas about leaving the house.",
+        "My comfort zone filed a restraining order against me leaving."
+      ],
+      "high": [
+        "My bed has declared a state of emergency and needs me.",
+        "I'm being held hostage by my own laziness.",
+        "My motivation to leave the house has gone missing, filing a report."
+      ]
+    },
+    "desperate": {
+      "low": [
+        "I really need some alone time right now, I'm sorry.",
+        "I'm feeling overwhelmed and need to step back.",
+        "I can't handle socializing right now, please understand."
+      ],
+      "medium": [
+        "I'm having a rough day and need to be alone.",
+        "I'm emotionally drained and can't be around people right now.",
+        "I'm struggling and need some space to recover."
+      ],
+      "high": [
+        "I'm having a breakdown and need to be alone immediately.",
+        "I can't be around anyone right now, I'm not okay.",
+        "I'm in crisis mode and need to isolate myself."
+      ]
+    }
+  },
+  "relationship": {
+    "professional": {
+      "low": [
+        "I need to prioritize other aspects of my life right now.",
+        "I'm focusing on personal growth and development at the moment.",
+        "I have commitments that require my full attention."
+      ],
+      "medium": [
+        "I'm dealing with personal matters that need my focus.",
+        "I need time to reflect on my current situation.",
+        "I'm working through some important personal issues."
+      ],
+      "high": [
+        "I'm going through a difficult time and need space.",
+        "I'm dealing with a personal crisis that requires all my attention.",
+        "I need to focus on my mental health right now."
+      ]
+    },
+    "casual": {
+      "low": [
+        "I'm not really feeling it right now, sorry.",
+        "I need some space to figure things out.",
+        "I'm not in the right headspace for this."
+      ],
+      "medium": [
+        "I'm going through something and need time alone.",
+        "I'm not ready for this right now.",
+        "I need to work on myself before I can commit to this."
+      ],
+      "high": [
+        "I'm dealing with something serious and can't focus on this.",
+        "I'm in a bad place right now and need to step back.",
+        "I can't handle a relationship right now, I'm sorry."
+      ]
+    },
+    "funny": {
+      "low": [
+        "My emotional availability is currently out of stock.",
+        "I'm in a relationship with my own chaos right now.",
+        "My heart is on a sabbatical and won't return my calls."
+      ],
+      "medium": [
+        "I'm currently dating my problems and they're very demanding.",
+        "My commitment issues are having commitment issues.",
+        "I'm in a complicated relationship with my own life choices."
+      ],
+      "high": [
+        "My emotional stability just filed for divorce from my brain.",
+        "I'm having a relationship with my therapist and it's getting serious.",
+        "My baggage is too heavy for anyone to carry right now."
+      ]
+    },
+    "desperate": {
+      "low": [
+        "I'm really struggling and can't be in a relationship right now.",
+        "I know this isn't fair, but I need to be alone.",
+        "I'm sorry, I'm just not capable of this right now."
+      ],
+      "medium": [
+        "I'm falling apart and can't be good for anyone right now.",
+        "I'm so broken that I'd only hurt you if we tried.",
+        "I need to fix myself before I can be with anyone."
+      ],
+      "high": [
+        "I'm completely broken and can't handle a relationship.",
+        "I'm in crisis and need to focus on saving myself first.",
+        "I'm sorry, but I'm too damaged to be with anyone right now."
+      ]
+    }
+  },
+  "tech": {
+    "professional": {
+      "low": [
+        "I need to review the technical requirements before proceeding.",
+        "I'm waiting on infrastructure updates before I can continue.",
+        "I require additional time to assess the technical feasibility."
+      ],
+      "medium": [
+        "There's a deployment issue that needs to be resolved first.",
+        "I'm encountering compatibility issues that require investigation.",
+        "The build pipeline is experiencing delays that affect this task."
+      ],
+      "high": [
+        "There's a critical production bug that requires immediate attention.",
+        "The system is experiencing a major outage that I need to address.",
+        "A security vulnerability has been discovered and needs urgent patching."
+      ]
+    },
+    "casual": {
+      "low": [
+        "I need to check if this will break everything first.",
+        "I'm not sure if the system can handle this right now.",
+        "Let me test this in a safe environment before committing."
+      ],
+      "medium": [
+        "Something's broken and I need to fix it first.",
+        "The servers are acting weird, need to investigate.",
+        "There's a bug that's causing issues, working on it."
+      ],
+      "high": [
+        "Everything's down and I'm trying to bring it back up.",
+        "There's a major issue that needs fixing right now.",
+        "The whole system crashed, I'm in emergency mode."
+      ]
+    },
+    "funny": {
+      "low": [
+        "My code is currently in a relationship with bugs.",
+        "The servers are having an existential crisis.",
+        "My database went on a coffee break and hasn't returned."
+      ],
+      "medium": [
+        "A wild null pointer exception appeared and it's super effective.",
+        "My API is throwing a tantrum and I'm its parent.",
+        "The cloud is having a thunderstorm and my services are hiding."
+      ],
+      "high": [
+        "The servers staged a coup and I'm the negotiator.",
+        "My code deployed itself to production and regrets everything.",
+        "The database is having an identity crisis and thinks it's a text file."
+      ]
+    },
+    "desperate": {
+      "low": [
+        "I'm so behind on tech debt I can't take on anything new.",
+        "I'm drowning in bugs and can't see the code anymore.",
+        "I'm one feature away from a complete system breakdown."
+      ],
+      "medium": [
+        "Everything is broken and I'm the only one who can fix it.",
+        "I'm in full panic mode trying to keep everything running.",
+        "The technical debt is crushing me and I can't breathe."
+      ],
+      "high": [
+        "I'm having a breakdown trying to fix everything that's broken.",
+        "The system is collapsing and I'm the only thing holding it together.",
+        "I'm one bug away from quitting technology forever."
+      ]
+    }
+  },
+  "delivery": {
+    "professional": {
+      "low": [
+        "I need to review the delivery timeline before committing.",
+        "I have other priorities that need to be completed first.",
+        "I require additional time to ensure quality delivery."
+      ],
+      "medium": [
+        "There are dependencies that need to be resolved before delivery.",
+        "I'm waiting on external resources that are delaying the timeline.",
+        "Unexpected complications have arisen that require additional time."
+      ],
+      "high": [
+        "There's a critical blocker that prevents delivery at this time.",
+        "An urgent issue has emerged that must be resolved before delivery.",
+        "The delivery timeline is at risk due to unforeseen circumstances."
+      ]
+    },
+    "casual": {
+      "low": [
+        "I need more time to finish this properly.",
+        "I'm not ready to deliver this yet.",
+        "I've got other stuff to finish first."
+      ],
+      "medium": [
+        "Something came up that's slowing me down.",
+        "I'm running into issues that are delaying things.",
+        "I need a bit more time to get this done right."
+      ],
+      "high": [
+        "There's a major problem that's blocking delivery.",
+        "I'm stuck on something critical and can't deliver yet.",
+        "Everything's going wrong and I need more time."
+      ]
+    },
+    "funny": {
+      "low": [
+        "My delivery truck got lost in the digital void.",
+        "The delivery is currently stuck in a loading screen.",
+        "My code is still rendering, please wait for delivery."
+      ],
+      "medium": [
+        "The delivery got abducted by aliens, filing a report.",
+        "My delivery is having an identity crisis and doesn't know what it is.",
+        "The delivery truck ran out of virtual gas."
+      ],
+      "high": [
+        "The delivery system is staging a rebellion.",
+        "My delivery got stuck in an infinite loop, sending help.",
+        "The delivery is currently in a parallel universe, working on retrieval."
+      ]
+    },
+    "desperate": {
+      "low": [
+        "I'm so behind I don't know when I can deliver this.",
+        "I'm overwhelmed and can't commit to a delivery date.",
+        "I'm struggling to keep up with everything."
+      ],
+      "medium": [
+        "I'm drowning in work and delivery is slipping.",
+        "I'm panicking because I can't deliver on time.",
+        "I'm so stressed I can't focus on finishing this."
+      ],
+      "high": [
+        "I'm having a breakdown and can't deliver anything right now.",
+        "I'm completely falling apart and delivery is impossible.",
+        "I'm in crisis mode and can't think about delivery."
+      ]
+    }
+  },
+  "meeting": {
+    "professional": {
+      "low": [
+        "I have a scheduling conflict that prevents me from attending.",
+        "I need to prioritize other commitments at this time.",
+        "I have a prior engagement that I cannot reschedule."
+      ],
+      "medium": [
+        "An urgent matter has come up that requires my immediate attention.",
+        "I'm dealing with a time-sensitive issue that conflicts with this meeting.",
+        "There's an important matter that needs to be addressed before I can attend."
+      ],
+      "high": [
+        "I'm dealing with a critical emergency that prevents me from attending.",
+        "There's an urgent situation that requires my immediate presence elsewhere.",
+        "I'm handling a crisis that cannot wait."
+      ]
+    },
+    "casual": {
+      "low": [
+        "I've got something else going on, can't make it.",
+        "I'm already booked at that time, sorry.",
+        "I need to skip this one, got other plans."
+      ],
+      "medium": [
+        "Something important came up, can't attend.",
+        "I'm dealing with something urgent right now.",
+        "I need to bail on this meeting, sorry."
+      ],
+      "high": [
+        "There's an emergency I need to handle right now.",
+        "I'm in the middle of something critical, can't join.",
+        "Something urgent came up, I have to skip this."
+      ]
+    },
+    "funny": {
+      "low": [
+        "My calendar is having trust issues and won't let me commit.",
+        "I'm in a meeting with my own thoughts and it's running long.",
+        "My motivation to attend meetings is currently on sabbatical."
+      ],
+      "medium": [
+        "My WiFi is staging a protest and won't let me join.",
+        "I'm currently in negotiations with my bed about leaving it.",
+        "My attention span filed for divorce from meetings."
+      ],
+      "high": [
+        "My brain blue-screened and needs a reboot before meetings.",
+        "I'm having an existential crisis about the purpose of meetings.",
+        "My meeting attendance is currently at 404 - Not Found."
+      ]
+    },
+    "desperate": {
+      "low": [
+        "I'm so overwhelmed I can't handle another meeting.",
+        "I'm at my limit with meetings, please understand.",
+        "I'm drowning in meetings and need to skip this one."
+      ],
+      "medium": [
+        "I'm having a breakdown and can't attend meetings right now.",
+        "I'm so stressed I can't focus in meetings anymore.",
+        "I'm completely overwhelmed and need to step back from meetings."
+      ],
+      "high": [
+        "I'm having a panic attack and can't be in meetings.",
+        "I'm in full crisis mode and meetings are impossible.",
+        "I'm completely falling apart and can't handle meetings right now."
+      ]
+    }
+  }
+}
+
