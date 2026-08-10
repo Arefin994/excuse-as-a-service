@@ -1,3 +1,5 @@
+
+
 # Excuse-as-a-Service (EaaS)
 
 ![Excuse-as-a-Service](images/image.png)
@@ -94,6 +96,16 @@ GET /health
 
 Returns API status and whether AI generation is available.
 
+**Example Response:**
+```json
+{
+  "status": "healthy",
+  "llmAvailable": true,
+  "llmProvider": "Gemini",
+  "timestamp": "2025-01-15T12:00:00.000Z"
+}
+```
+
 ## Examples
 
 ```bash
@@ -188,4 +200,3 @@ Contributions welcome! You can:
 - Add new contexts or tones
 - Improve performance
 - Fix bugs
-
